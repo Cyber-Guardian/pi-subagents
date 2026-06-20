@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Simplified the public `acceptance` and chain tool schemas so Kimi/Moonshot-style parsers can load `subagent`, while runtime validation still rejects malformed acceptance config and dynamic fanout steps. Thanks to Sergio Agosti (@sergio-agosti) for #249.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
