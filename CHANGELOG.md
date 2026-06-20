@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Report field-level acceptance-report validation errors instead of a generic parse failure, and clarify array element types in the acceptance prompt. Thanks to Whisperfall (@Whisperfall) for #264 and josephkEA (@josephkEA) for the follow-up reproduction.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
