@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Bound async `events.jsonl` growth by dropping noisy child `message_update` snapshots, capping persisted child diagnostics, and scanning control events in chunks during status polling. Thanks to Tri Van Pham (@pvtri96) for #246.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
