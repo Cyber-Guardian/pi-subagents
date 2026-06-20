@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Reject duplicate concurrent `subagent` execution calls while a prior subagent dispatch is still in progress, keeping intentional parallel mode within a single call unchanged. Thanks to desideratum (@desideratum) for #247.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
