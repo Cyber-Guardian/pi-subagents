@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Discover nested grouped skills such as `.pi/skills/group/name/SKILL.md` so subagents match the host runtime's recursive skill lookup. Thanks to Weaxs (@Weaxs) for #262.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
