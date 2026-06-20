@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Accept structured acceptance reports emitted in JSON-family fences when the fenced body has the acceptance-report shape. Thanks to Suleiman Tawil (@stawils) for #253.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
