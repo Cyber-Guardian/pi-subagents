@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Keep top-level parallel `defaultProgress` files in run-scoped artifact storage instead of the parent working directory. Thanks to youngshine (@smithyyang) for #224.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
