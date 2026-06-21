@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Respect each agent's `defaultContext` in mixed parallel and chain subagent calls when no explicit `context` is provided, so fresh-default scouts no longer inherit forked parent transcripts just because another agent in the same invocation defaults to fork. Thanks to Mitch Fultz (@fitchmultz) for #228.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
