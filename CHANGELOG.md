@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- List inherited subagent skills by name, description, and file path instead of inlining full skill bodies, and ensure tool-restricted children can read those skill files on demand. Thanks to Ruben Paz (@Istar-Eldritch) for #183.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
