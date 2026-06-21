@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Added `subagents.disableThinking` so bundled builtin agents can drop thinking suffix defaults for providers that do not accept them. Thanks to Joshua Harding (@jhstatewide) for #212.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
