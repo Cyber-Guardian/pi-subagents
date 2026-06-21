@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Hardened npm installs by tracking `package-lock.json`, pinning direct dependencies, and using `npm ci --ignore-scripts` in CI and release workflows. Thanks to Modestas Vainius (@modax) for #234.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
