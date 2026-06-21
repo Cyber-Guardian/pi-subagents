@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Apply `subagents.agentOverrides.<name>` to matching user-scope and project-scope custom agents, while keeping explicit agent frontmatter authoritative per field. Thanks to Jacek Juraszek (@jjuraszek) for #218.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
