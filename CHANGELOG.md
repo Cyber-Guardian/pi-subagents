@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- Make runtime `output` overrides authoritative in child task and system prompts, and remove stale static filenames from bundled output-format instructions. Thanks to youngshine (@smithyyang) for #223.
+
 ## [0.30.0] - 2026-06-20
 
 ### Added
