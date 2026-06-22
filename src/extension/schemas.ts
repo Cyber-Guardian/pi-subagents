@@ -236,11 +236,12 @@ const ChainItem = Type.Object({
 }, {
 	description: "Chain step: use {agent, task?, ...} for sequential, {parallel: [...]} for static concurrent execution, or {expand, parallel: {...}, collect} for dynamic fanout.",
 	additionalProperties: false,
-	allOf: [
-		{ if: { required: ["expand"] }, then: { required: ["parallel", "collect"], properties: { parallel: { type: "object" } } } },
-		{ if: { required: ["collect"] }, then: { required: ["expand", "parallel"], properties: { parallel: { type: "object" } } } },
-		{ not: { required: ["expand"], properties: { parallel: { type: "array", items: {} } } } },
-	],
+	// CG patch (v0.30.0-cg.1): removed the if/then/else + not conditionals that
+	// guarded the expand<->collect<->parallel relationships. Some tool-calling
+	// backends (e.g. Fireworks kimi) reject if/then/else and not entirely, which
+	// made the whole `subagent` tool unloadable on those models. The runtime
+	// already validates these relationships during chain execution, so the
+	// declarative guards are redundant.
 });
 
 const ControlOverrides = Type.Object({
